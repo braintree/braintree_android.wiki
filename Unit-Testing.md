@@ -6,7 +6,6 @@ Unit tests adhere to the following pattern:
 * Test function names are wrapped in backticks to allow for the inclusion of spaces
     * Test function names follow a Given / When / Then format
 * Example function name: ``fun `when launch is called and Failure is returned, then app switch failed analytics event is sent`()``
-
 * Test Classes are appended with UnitTest Example: `PayPalLauncherUnitTest`
 
 Example unit test class: [AnalyticsApiUnitTest.kt](https://github.com/braintree/braintree_android/blob/main/BraintreeCore/src/test/java/com/braintreepayments/api/core/AnalyticsApiUnitTest.kt)
